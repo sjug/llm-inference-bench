@@ -3,3 +3,4 @@
 # never commit a local copy.
 data/gpqa_diamond.jsonl
 __pycache__/
+/results/

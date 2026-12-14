@@ -244,6 +244,7 @@ python3 llm_decode_bench.py --port 8000 --model glm-5.3-flash --tool-eval \
 | `--tool-eval-ref` | pinned commit | tool-eval-bench commit, tag or branch to install and run; also `LLM_BENCH_TOOL_EVAL_REF` |
 | `--tool-eval-bin` | | Run an existing tool-eval-bench executable instead of installing one |
 | `--output` | `benchmark_results.json` | Output file path |
+| `--metadata KEY=VALUE` | | Repeatable user metadata stored under the top-level `run_metadata` object; keys must be unique |
 | `--kv-budget` | `0` | KV cache budget in tokens (0 = auto-detect) |
 | `--skip-prefill` | | Skip prefill reporting entirely |
 
